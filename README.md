@@ -20,3 +20,4 @@
 
 ###
 
+<a href="https://daily.dev/filipposecchi"><img src="https://api.daily.dev/devcards/v2/Ggy7xMxTE.png?r=qjn&type=default" width="356" alt="Filippo Secchi's Dev Card"/></a>
