@@ -19,5 +19,3 @@
 <p>Highly technical, opinionated Principal AI Architect, Zero-Trust Cloud Security Architect and Staff Software Engineer with over 20 years of experience designig resilient Zero-Trust cloud infrastructures, multi-paradigm data layer and deep tech innovations. Creator of Omnilay, a proprietary domain-agnostic Cognitive Execution Layer that optimizes inference costs and eliminates LLM hallucinations through absolute atomization.</p>
 
 ###
-
-<a href="https://daily.dev/filipposecchi"><img src="https://api.daily.dev/devcards/v2/Ggy7xMxTE.png?r=qjn&type=default" width="356" alt="Filippo Secchi's Dev Card"/></a>
