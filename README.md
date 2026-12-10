@@ -1,9 +1,3 @@
-
-
-## 🌐Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/filippo-secchi-b35b6540) [![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/14101154) 
-
-
 <div align="center">
 
 # Filippo Secchi
@@ -23,7 +17,7 @@
 
 With over **20 years of hands-on experience** in distributed systems, cryptography, and high-throughput backend architecture, I design sovereign, zero-trust infrastructure built for extreme performance and mathematical privacy.
 
-Today, I am the **Founder & Chief Systems Architect at [Ætherial](https://aetherial.online)**—a sovereign, self-contained **Data, AI, Security & Compliance Runtime** engineered from scratch in **Rust** (`65 Zeros → 1 Platform`).
+Today, I am the **Founder & Chief Systems Architect at [Ætherial](https://aetherial.online)**—a sovereign, self-contained **Data, AI, Security & Compliance Runtime** engineered from scratch as a **Solo Developer** (`65 Zeros → 1 Platform`).
 
 * **True Zero-Knowledge Custody (`BYOK + BYOS + BYOC`):** Turning standard object storage into a sub-millisecond, 17-engine execution fabric where plaintext payloads and customer master keys never touch vendor servers.
 * **Zero-Footprint Memory Hygiene:** Designing deterministic swap-locked (`mlock`) execution arenas with immediate `0x00` memory zeroization (`0 B` residual footprint) and per-actor physical isolation.
