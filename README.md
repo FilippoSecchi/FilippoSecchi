@@ -10,10 +10,10 @@
 ### **Founder & Chief Systems Architect @ [Ætherial](https://aetherial.online)**
 **Zero-Knowledge Cloud Security Architect • Principal AI & Distributed Systems Engineer (`20+ Years`)**
 
-[![Ætherial](https://shields.io)](https://aetherial.online)
-[![GitHub Org](https://shields.io)](https://github.com)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Stack Overflow](https://shields.io)](https://stackoverflow.com)
+[Ætherial](https://aetherial.online)
+[GitHub](https://github.com/aetherial-online/)
+[LinkedIn](https://www.linkedin.com/in/filippo-secchi/)
+[Stack Overflow](https://stackoverflow.com/users/14101154)
 
 </div>
 
