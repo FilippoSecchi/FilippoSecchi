@@ -4,6 +4,8 @@
 ### **Founder & Chief Systems Architect @ [Ætherial](https://aetherial.online)**
 **Zero-Knowledge Cloud Security Architect • Principal AI & Distributed Systems Engineer (`20+ Years`)**
 
+[![Sponsor](https://badgen.net/badge/Sponsor/GitHub/pink?icon=github)](https://github.com/sponsors/FilippoSecchi)
+
 [Ætherial](https://aetherial.online)
 [GitHub](https://github.com/aetherial-online/)
 [LinkedIn](https://www.linkedin.com/in/filippo-secchi/)
