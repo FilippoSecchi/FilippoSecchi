@@ -43,7 +43,7 @@ Today, I am the **Founder & Chief Systems Architect at [Ætherial](https://aethe
 
 <div align="center">
 
-**Building sovereign infrastructure in Europe.**  
+**Building Next-Gen Data Storage Fabric**  
 [aetherial.online](https://aetherial.online) • [Aetherial GitHub Organization](https://github.com/aetherial-online)
 
 </div>
