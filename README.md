@@ -6,11 +6,12 @@
 
 [![Sponsor](https://badgen.net/badge/Sponsor/GitHub/pink?icon=github)](https://github.com/sponsors/FilippoSecchi)
 
-[Ætherial](https://aetherial.online)
-[GitHub](https://github.com/aetherial-online/)
-[LinkedIn](https://www.linkedin.com/in/filippo-secchi/)
-[Stack Overflow](https://stackoverflow.com/users/14101154)
 
+[Linkedin](https://www.linkedin.com/in/filippo-secchi/)
+[Ætherial - GitHub](https://github.com/aetherial-online/)
+[Ætherial - Website](https://aetherial.online)
+[Ætherial - Linkedin](https://it.linkedin.com/company/aetherial-online)
+[Ætherial - Daily.dev](https://daily.dev/squads/aetherial)
 </div>
 
 ---
